@@ -12,7 +12,7 @@ backtrace = []
 
 [dependencies]
 wayland-client = "0.31.15"
-wl-clipboard-rs = "0.9.3"
+wl-clipboard-rs = "0.9.5"
 cli-clipboard = "0.2.0"
 arboard = "2.0.0"
 x11-clipboard = "0.5.3"
